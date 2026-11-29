@@ -1,4 +1,3 @@
-/* Application tracks: AI applied to real work domains (continue from the core) */
 (function(){
 var tracks=[
 {
